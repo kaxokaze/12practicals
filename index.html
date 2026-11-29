@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1767b2">
+  <meta name="description" content="A Windows XP-inspired practical and project workspace for Class XII — Physics, Chemistry, Mathematics, Biology, English and Computer Science.">
+  <title>12 Practicals — Class XII Workspace</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="desktop" id="desktop">
+    <div class="desktop-shortcuts" aria-label="Desktop shortcuts">
+      <button class="shortcut" data-open="overview"><span class="shortcut-icon computer">▣</span><span>My Practicals</span></button>
+      <button class="shortcut" data-open="subjects"><span class="shortcut-icon folder">📁</span><span>Subject Files</span></button>
+      <button class="shortcut" data-open="schedule"><span class="shortcut-icon calendar">▦</span><span>Work Plan</span></button>
+      <button class="shortcut" data-open="materials"><span class="shortcut-icon recycle">♻</span><span>Materials</span></button>
+    </div>
+    <main class="window main-window" id="main-window" aria-label="12 Practicals workspace">
+      <div class="titlebar">
+        <div class="titlebar-title"><span class="titlebar-mark">XP</span><span id="window-title">12 Practicals — Overview</span></div>
+        <div class="window-controls"><button aria-label="Minimize" title="Minimize" id="minimize">_</button><button aria-label="Maximize" title="Maximize" id="maximize">□</button><button aria-label="Close" title="Close" id="close">×</button></div>
+      </div>
+      <div class="menubar"><button data-menu="file">File</button><button data-menu="view">View</button><button data-menu="help">Help</button><span class="menu-spacer"></span><span class="menubar-note">CLASS XII · 2025–26</span></div>
+      <div class="toolbar"><button class="toolbar-button" data-open="overview"><span>⌂</span> Home</button><button class="toolbar-button" data-open="subjects"><span>▤</span> Subjects</button><button class="toolbar-button" data-open="schedule"><span>▦</span> Plan</button><button class="toolbar-button" data-open="materials"><span>✎</span> Materials</button><div class="toolbar-location"><span>Address</span><div>⌖ <strong id="address-label">My Practicals</strong></div></div></div>
+      <div class="workspace">
+        <aside class="sidebar">
+          <section class="side-panel"><h2>System Tasks</h2><button data-open="overview">▸ Overview</button><button data-open="subjects">▸ Subject folders</button><button data-open="schedule">▸ Work plan</button><button data-open="materials">▸ Shopping list</button></section>
+          <section class="side-panel"><h2>Other Places</h2><button data-open="references">▸ Uploaded references</button><a href="https://github.com/kaxokaze/12practicals" target="_blank" rel="noreferrer">▸ GitHub repository ↗</a></section>
+          <div class="help-card"><span class="help-icon">?</span><strong>Need a hand?</strong><p>Open a subject folder to see its required work, reference files and current status.</p></div>
+        </aside>
+        <section class="content" id="content" tabindex="-1"></section>
+      </div>
+      <div class="statusbar"><span id="status-left">Ready</span><span id="status-right">10 core submissions · 6 subjects</span></div>
+    </main>
+    <div class="desktop-note"><span class="note-dot"></span> Your practical work, organised.</div>
+    <div class="taskbar">
+      <button class="start-button" id="start-button"><span class="windows-flag"><i></i><i></i><i></i><i></i></span><b>start</b></button>
+      <div class="taskbar-divider"></div>
+      <button class="task-button active" id="task-main"><span class="task-mini">XP</span> 12 Practicals</button>
+      <div class="taskbar-tray"><span class="tray-status">●</span><span id="clock">--:--</span></div>
+    </div>
+    <div class="start-menu hidden" id="start-menu">
+      <div class="start-user"><div class="user-avatar">12</div><div><strong>Class XII Student</strong><small>Practical Workspace</small></div></div>
+      <div class="start-columns"><div class="start-apps"><button data-open="overview">▣ <span>My Practicals</span></button><button data-open="subjects">📁 <span>Subject Files</span></button><button data-open="schedule">▦ <span>Work Plan</span></button><button data-open="materials">✎ <span>Materials Checklist</span></button></div><div class="start-links"><strong>My subjects</strong><button data-subject="Physics">Physics</button><button data-subject="Chemistry">Chemistry</button><button data-subject="Mathematics">Mathematics</button><button data-subject="Biology">Biology</button><button data-subject="English">English</button><button data-subject="Computer Science">Computer Science</button></div></div>
+      <div class="start-footer"><span>12 Practicals</span><button id="start-close">Turn off computer ⏻</button></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
